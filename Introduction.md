@@ -1,3 +1,6 @@
+Oh Hello, hopefully you like our elegant marketplace :1st_place_medal: 
+
+
 ## marketplace provides you the following :
 ### 1. Product & Product Variation System
 Create simple products, and complex ones using variation system by attaching the product to a specific type.
